@@ -9,6 +9,7 @@ The library allows programs to:
 - Initialize a Hash Table
 - Insert Key-Value Pairs to the Hashtable
 - Get Values from the hashtable via key
+- Free the hashtable
 
 # Version
 v0.0.1
